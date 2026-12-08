@@ -14,7 +14,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	github.com/stripe/stripe-go/v76 v76.25.0
 	go.opentelemetry.io/otel v1.48.0
-	go.opentelemetry.io/otel/exporters/stdout/stdouttrace v1.47.0
+	go.opentelemetry.io/otel/exporters/stdout/stdouttrace v1.48.0
 	go.opentelemetry.io/otel/sdk v1.48.0
 	golang.org/x/crypto v0.59.0
 	modernc.org/sqlite v1.64.0
