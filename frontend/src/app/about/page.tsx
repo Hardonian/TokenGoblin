@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { SiteFooter } from "@/components/layout";
 
@@ -58,7 +59,7 @@ export default function AboutPage() {
 
         <div className="mt-16 grid gap-6 md:grid-cols-3">
           {brands.map((brand) => (
-            <a
+            <Link
               key={brand.name}
               href={brand.href}
               className="group border border-[#333] bg-black p-6 transition-colors hover:border-[#ffb000] flex flex-col justify-between"
@@ -82,7 +83,7 @@ export default function AboutPage() {
                   {brand.github}
                 </span>
               </div>
-            </a>
+            </Link>
           ))}
         </div>
 
